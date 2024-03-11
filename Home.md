@@ -2,6 +2,20 @@
 
 ## Key Features and Guides
 
+### Supported Panels
+
+PteroSync supports both the **Pterodactyl Panel** and the **Wisp Game Panel**. You can switch between these panels simply by changing the value in `config.json`.
+
+To use the Pterodactyl Panel:
+```json
+"game_panel": "pterodactyl",
+```
+
+To use Wisp Panel:
+```json
+"game_panel": "wisp",
+```
+
 ### Ports Ranges
 [Ports Ranges](https://github.com/wohahobg/PteroSync/wiki/Ports-Ranges)  
 This section provides detailed information on how PteroSync manages port ranges. It covers the setup and configuration of port ranges, essential for effective server management.
