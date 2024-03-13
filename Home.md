@@ -6,6 +6,7 @@
 
 Explore our [Config Key Guide](https://github.com/wohahobg/PteroSync/wiki/Config-Descriptions) for insights on PteroSync settings. It details each key's role in syncing WHMCS with Pterodactyl, helping you tailor your setup.
 
+For guidance on setting up PteroSync to synchronize client data between WHMCS and Pterodactyl, check out our [Setup Guide](https://github.com/wohahobg/PteroSync/wiki/WHMCS‐Pterodactyl-Sync-Setup). This documentation provides step-by-step instructions for seamless integration.
 
 
 ### Ports Ranges
