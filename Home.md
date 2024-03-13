@@ -2,19 +2,11 @@
 
 ## Key Features and Guides
 
-### Supported Panels
+### Config Help
 
-PteroSync supports both the **Pterodactyl Panel** and the **Wisp Game Panel**. You can switch between these panels simply by changing the value in `config.json`.
+Explore our [Config Key Guide](https://github.com/wohahobg/PteroSync/wiki/Config-Descriptions) for insights on PteroSync settings. It details each key's role in syncing WHMCS with Pterodactyl, helping you tailor your setup.
 
-To use the Pterodactyl Panel:
-```json
-"game_panel": "pterodactyl",
-```
 
-To use Wisp Panel:
-```json
-"game_panel": "wisp",
-```
 
 ### Ports Ranges
 [Ports Ranges](https://github.com/wohahobg/PteroSync/wiki/Ports-Ranges)  
