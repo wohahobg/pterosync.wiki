@@ -20,7 +20,7 @@
 - **Description**: When enabled, shows server information such as online players, max players, and server status. Utilizes `api.gamecms.org` for this feature. If some games do not work, opening a GitHub issue with detailed information is recommended.
 - **Default Value**: `true`
 
-#### `allow_client_area_password_changer`
+#### `enable_client_area_password_changer`
 - **Description**: When enabled, clients are allowed to change their Pterodactyl passwords directly from the product view in the WHMCS client area.
 - **Default Value**: `false`
 
