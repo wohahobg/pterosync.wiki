@@ -28,3 +28,7 @@
 - **Description**: This feature links WHMCS and Pterodactyl, syncing account updates like password changes using the client's ID and email. It ensures game server and billing details match across both platforms. For simplicity and to avoid mix-ups, it's best to disable direct password changes in the client area, keeping everything streamlined and consistent.
 - **Default Value**: `false`
 
+#### `use_alias_ip`
+- **Description**: This feature allows you to use the use alias ip, note if the alias ip is empty the module will skip and store the IP.
+- **Default Value**: `false`
+
