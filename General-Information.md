@@ -50,5 +50,11 @@ Defines the number of backups the client can create for their server, ensuring d
 ### Allocations
 Specifies the number of allocations the client can create for their server. This includes things like port assignments and network settings.
 
-### Server Splitter Addon - Split Limit
-Maximize your server's efficiency with the [Server Splitter Addon](https://bagou450.com/product/pterodactyl/addons/management/server-splitter). This tool allows you to divide your server's resources, creating multiple smaller servers each tailored with its own set of memory, disk space, and swap allocations. The 'Split Limit' feature lets you control the number of server divisions: Optimize your server performance and manage resources more effectively with the Server Splitter Addon!
+### Feature Limits
+Enhance your server capabilities by setting various feature limits. You can add any `feature_limits` from any add-on in your Pterodactyl setup. Utilize JSON to specify feature limits, such as:
+```json
+{"proxies": 2, "split_limit": 2}
+```
+
+## CPU Pinning
+Optimize server performance with CPU pinning. This allows you to specify the CPU cores that the process can run on, or leave it blank to allow all cores. Format options include a single number or a comma-separated list, such as `0, 0-1,3`, or `0,1,3,4`.
