@@ -1,1 +1,1 @@
-test
+Please read the [Wiki](https://github.com/wohahobg/pterosync/wiki) page carefully; it contains all the information you need. If you require support, please provide as many details as possible about your issue. Including the module log from WHMCS will also be very helpful.
