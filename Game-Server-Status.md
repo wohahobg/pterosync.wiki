@@ -8,8 +8,6 @@ The feature operates by checking if a server has a specified query port. If a qu
 
 ### Enabling Game Server Status
 
-### Enabling Game Server Status
-
 By default, the Game Server Status feature is disabled to ensure optimal performance for all users. However, enabling it is straightforward:
 
 1. Locate the `config.json` file within your PteroSync installation.
@@ -30,9 +28,19 @@ We use the third-party service [api.gamecms.org](https://api.gamecms.org) to fet
 - **Online Players:** The current number of players on the server.
 - **Server Name:** The name of the server, which is hidden if it is not set or is empty.
 
+### Choosing Server Status Name
+
+To choose what name to use for Server Status, you need to edit each product and set the desired option. The options are:
+
+- **Node Name:** We will use the node name for the game name.
+- **Nest Name:** We will use the nest name for the game name.
+- **Do not show server status:** This means it won't show server status on the client area.
+
+Ensure your nest/egg names are in English, such as "Minecraft", "Source", "cs2", "FiveM", etc. The module won't support any custom names that are not English-friendly.
+
 ### Reporting Issues
 
-While we strive to support a wide range of games, there might be instances where specific games do not work as expected with the Game Server Status feature. If you encounter any issues or if your game is not supported, please feel free to open an issue on our [GitHub repository](https://github.com/wohahobg/PteroSync/issues). Your feedback helps us improve support for all users.
+While we strive to support a wide range of games, there might be instances where specific games do not work as expected with the Game Server Status feature. If you encounter any issues or if your game is not supported, please feel free to open an issue on our [GitHub repository](https://github.com/wohahobg/pterosync/issues). Your feedback helps us improve support for all users.
 
 ---
 
