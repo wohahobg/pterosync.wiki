@@ -6,9 +6,14 @@ This section is dedicated to the configuration of port ranges for various server
 
 
 **Example**:
-
-    {"SERVER_PORT": "7777-7780", "QUERY_PORT": "27015-27019", "RCON_PORT": "27020-27030","EXTRA_ALLOCATION": "27019-27030:2"}
-
+```json
+ {
+    "SERVER_PORT": "7777-7780",
+    "QUERY_PORT": "27015-27019",
+    "RCON_PORT": "27020-27030",
+    "EXTRA_ALLOCATION": "27019-27030:2"
+}
+```
 
 **SERVER\_PORT** is required!
 
