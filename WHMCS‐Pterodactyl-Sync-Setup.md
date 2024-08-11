@@ -1,27 +1,68 @@
-### Configuration for Sync between WHMCS & Pterodactyl
+# PteroSync & WHMCS Integration Guide
 
-To integrate PteroSync with WHMCS effectively, it's recommended to adjust the following configurations in your `config.json` file for PteroSync:
+This guide provides detailed instructions on configuring PteroSync to work seamlessly with WHMCS. Follow the steps below to ensure a smooth integration and maintain consistency across your platforms.
 
-- **`enable_whmcs_user_sync`**: This should be set to `true` to enable automatic user synchronization between WHMCS and Pterodactyl. This setting ensures that user information is kept consistent across both platforms.
+## 1. Configure `config.json` for PteroSync
 
-- **`enable_client_area_password_changer`**: It is recommended to set this to `false`. This setting disables the password change option in the client area of PteroSync, directing users to manage their password through WHMCS instead. This helps maintain security and consistency for user credentials.
+To ensure proper synchronization between WHMCS and Pterodactyl, adjust the following settings in your `config.json` file:
 
-### Modifying Pterodactyl's AccountController.php
+### `enable_whmcs_user_sync`
+- **Purpose**: Automatically synchronizes users between WHMCS and Pterodactyl.
+- **Recommended Setting**: `true`
+- **Benefit**: Ensures user information is consistently updated on both platforms.
 
-For a seamless integration and to prevent users from bypassing the WHMCS platform for updates, modifications to the `AccountController.php` within Pterodactyl are required. Specifically, you'll need to adjust the `updateEmail` and `updatePassword` methods.
+### `enable_client_area_password_changer`
+- **Purpose**: Manages where users can change their passwords.
+- **Recommended Setting**: `false`
+- **Benefit**: Directs users to change their password through WHMCS, enhancing security and consistency.
 
-Locate these methods within:
-app/Http/Controllers/Api/Client/AccountController.php
-For both methods, add the following return statement at the top of the function:
+## 2. Modify Pterodactyl's Controllers
 
+To prevent users from bypassing WHMCS for account updates, you'll need to modify specific methods in various Pterodactyl controllers.
 
-For both methods, add the following return statement at the top of the function:
+### Files and Methods to be Modified
 
-```php
-return response()->json([
-    'message' => 'This operation is managed through WHMCS. Please update your information there.',
-], 403);
+1. **`app/Http/Controllers/Auth/ForgotPasswordController.php`**
+   - **Method**: `sendResetLinkEmail`
+   
+2. **`app/Http/Controllers/Auth/ResetPasswordController.php`**
+   - **Method**: `resetPassword`
+
+3. **`app/Http/Controllers/Api/Client/AccountController.php`**
+   - **Methods**: `updateEmail` and `updatePassword`
+
+### Instructions for Modifying the Methods
+
+1. **Locate the Methods**:
+   - Navigate to each of the following files:
+     - `app/Http/Controllers/Auth/ForgotPasswordController.php`
+     - `app/Http/Controllers/Auth/ResetPasswordController.php`
+     - `app/Http/Controllers/Api/Client/AccountController.php`
+   - Find the relevant methods in each file.
+
+2. **Add the Following Code**:
+   - At the top of each method, insert the following return statement:
+
+````
+    return response()->json([
+        'message' => 'This operation is managed through WHMCS. Please update your information there.',
+    ], 403);
 ```
 
-Example:
+### Example of Updated Method in `AccountController.php`
+
+```php
+public function updateEmail(Request $request)
+{
+    return response()->json([
+        'message' => 'This operation is managed through WHMCS. Please update your information there.',
+    ], 403);
+
+    // Original method code...
+}
+```
+### Visual Example
+
 ![Example](https://i.imgur.com/VTmRDZ8.png)
+
+This modification ensures that any attempt to update user information directly through Pterodactyl will be redirected to WHMCS, maintaining consistent data management.
