@@ -43,7 +43,7 @@ To prevent users from bypassing WHMCS for account updates, you'll need to modify
 2. **Add the Following Code**:
    - At the top of each method, insert the following return statement:
 
-```
+```php
     return response()->json([
         'message' => 'This operation is managed through WHMCS. Please update your information there.',
     ], 403);
