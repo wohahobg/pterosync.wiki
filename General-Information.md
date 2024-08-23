@@ -100,3 +100,8 @@ You can use the feature limits in your WHMCS Configurable Options. Just ensure y
 **Configurable Option Name:** `threads`
 
 Optimize server performance with CPU pinning. This allows you to specify the CPU cores that the process can run on or leave it blank to allow all cores. Format options include a single number or a comma-separated list, such as `0`, `0-1,3`, or `0,1,3,4`.
+
+### Server Configuration Access
+
+For detailed information and instructions on using the Server Configuration Access feature, please visit the [PteroSync Server Configuration Access](
+https://github.com/wohahobg/pterosync/wiki/Server-Configuration-Access) page.
