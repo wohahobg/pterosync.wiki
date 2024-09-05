@@ -2,6 +2,14 @@
 
 This guide provides detailed instructions on configuring PteroSync to work seamlessly with WHMCS. Follow the steps below to ensure a smooth integration and maintain consistency across your platforms.
 
+> [!WARNING]  
+> ## Passwords will not be auto sync for old clients!
+> ### How does it work?
+> * For new clients it create pterodactyl user and it set the password.
+> * For old/existing clients they must change theirs password at least one time via WHMCS!
+> * Ensure you follow the steps below.
+
+
 ## 1. Configure `config.json` for PteroSync
 
 To ensure proper synchronization between WHMCS and Pterodactyl, adjust the following settings in your `config.json` file:
@@ -66,3 +74,5 @@ public function updateEmail(Request $request)
 ![Example](https://i.imgur.com/VTmRDZ8.png)
 
 This modification ensures that any attempt to update user information directly through Pterodactyl will be redirected to WHMCS, maintaining consistent data management.
+
+***
