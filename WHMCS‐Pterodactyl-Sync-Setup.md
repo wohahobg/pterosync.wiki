@@ -53,7 +53,7 @@ To prevent users from bypassing WHMCS for account updates, you'll need to modify
 
 ```php
     return response()->json([
-        'message' => 'This operation is managed through WHMCS. Please update your information there.',
+        'error' => 'This operation is managed through WHMCS. Please update your information there.',
     ], 403);
 ```
 
@@ -63,7 +63,7 @@ To prevent users from bypassing WHMCS for account updates, you'll need to modify
 public function updateEmail(Request $request)
 {
     return response()->json([
-        'message' => 'This operation is managed through WHMCS. Please update your information there.',
+        'error' => 'This operation is managed through WHMCS. Please update your information there.',
     ], 403);
 
     // Original method code...
