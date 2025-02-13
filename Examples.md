@@ -35,7 +35,7 @@ Ports Ranges Value:
 {
   "SERVER_PORT": "22003-22033",
   "SERVER_WEBPORT": "22005-22035",
-  "EXTRA_ALLOCATION": "22126-22156"  # This ensures adding +123 ports from the server port.
+  "EXTRA_ALLOCATION": "22126-22156"  # This ensured are adding an extra port in that range, if the egg does not have variable for it, but the port it's required.
 }
 ```
 
