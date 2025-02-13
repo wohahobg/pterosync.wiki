@@ -1,25 +1,25 @@
-#### Default Variables
+# 🛠 Default Server Variables
 
-This section allows you to set default server variables. These variables are crucial for configuring server settings, such as player limits, environmental parameters, or other custom settings.
+This section allows you to set **default server variables**. These variables are crucial for configuring server settings, such as **player limits, environmental parameters, or other custom settings**.
 
-**Important:** The variables used here must correspond to those available in your Pterodactyl Egg settings. This alignment ensures that the variables defined in the JSON configuration are recognized and properly applied by the Pterodactyl server management system.
+> ⚠ **Important:** The variables used here **must** match those available in your **Pterodactyl Egg settings**. This ensures that the variables in your JSON configuration are recognized and applied correctly by **Pterodactyl**.
 
-**JSON Format:** Default variables should be defined using JSON format for structured and clear configuration.
+## 📌 JSON Format
+Default variables should be defined using **JSON format** for structured and clear configuration.
 
-**Example:** To set a maximum number of players to 30, use: `{"MAX_PLAYERS": 30}`
+### ✅ Example:
+```json
+{
+  "MAX_PLAYERS": 30
+}
+```
+💡 **Make sure that variables like** `MAX_PLAYERS` **exist in your Pterodactyl Egg settings**. Otherwise, they won’t work.
 
-It is essential to ensure that any variable such as `MAX_PLAYERS`, `QUERY_PORT`, etc., used in the JSON configuration, is also defined in the Egg's variable settings in the Pterodactyl panel. This ensures consistency and proper functionality.
+### 🛠 Validating Your JSON
+To ensure your JSON is formatted correctly, use [JSONLint](https://jsonlint.com) ✅.
 
-These settings provide a standardized baseline for server operations, making it easier to manage and deploy servers with consistent configurations.
+---
 
-You can use [https://jsonlint.com](https://jsonlint.com) to validate your default variables json.
+## 🎛 WHMCS Configurable Options
 
-#### **Custom Variables From PteroSync**
-
-These are special variables provided by **PteroSync**, designed to enhance the functionality and configurability of your server setup within the Pterodactyl environment.
-
-*   **SERVER\_PORT\_OFFSET:** Returns the SERVER port offset, if it exists. This variable is particularly useful for dynamically setting other port-related variables within your configuration.  
-    For example, you can use SERVER\_PORT\_OFFSET to automatically determine the QUERY\_PORT or any other port setting in your default variables, ensuring consistent and context-aware configuration.  
-    **Usage:** In your JSON configuration for default variables, you can reference this variable as needed. For example, `{"QUERY_PORT": "SERVER_PORT_OFFSET"}` would dynamically set the QUERY\_PORT based on the SERVER\_PORT\_OFFSET value.
-
-Using these custom variables allows for more sophisticated and tailored server configurations, taking advantage of the advanced features offered by PteroSync within the Pterodactyl platform.
+You can use **Default Variables** in your **WHMCS Configurable Options**. Just ensure that your **Configurable Option exists in your Default Variables JSON and pterodacatyl Egg by itself.**, as shown above.
