@@ -105,3 +105,11 @@ Optimize server performance with CPU pinning. This allows you to specify the CPU
 
 For detailed information and instructions on using the Server Configuration Access feature, please visit the [PteroSync Server Configuration Access](
 https://github.com/wohahobg/pterosync/wiki/Server-Configuration-Access) page.
+
+### Dedicated Port
+
+Works like Dedicated IP but reserves only a specific port instead of the entire IP. It ensures that the first port from the configured Ports Range (e.g., "SERVER_PORT":"27015-27020", which means 27015 will always be used) is assigned to the server, guaranteeing a fixed port for that client.
+
+> [!WARNING] 
+> The Ports Ranges must be valid JSON and content SERVER_PORT in. Read more about [Ports Ranges](https://github.com/wohahobg/pterosync/wiki/Ports-Ranges/)
+
