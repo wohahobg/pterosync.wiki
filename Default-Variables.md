@@ -10,7 +10,7 @@ Default variables should be defined using **JSON format** for structured and cle
 ### ✅ Example:
 ```json
 {
-  "MAX_PLAYERS": 30
+  "MAX_PLAYERS": "30"
 }
 ```
 💡 **Make sure that variables like** `MAX_PLAYERS` **exist in your Pterodactyl Egg settings**. Otherwise, they won’t work.
