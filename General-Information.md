@@ -107,7 +107,7 @@ For detailed information and instructions on using the Server Configuration Acce
 https://github.com/wohahobg/pterosync/wiki/Server-Configuration-Access) page.
 
 ### Dedicated Port
-Configurable Option Name: dedicated_port
+Configurable Option Name: `dedicated_port`
 
 Works like Dedicated IP but reserves only a specific port instead of the entire IP. It ensures that the first port from the configured Ports Range (e.g., "SERVER_PORT":"27015-27020", which means 27015 will always be used) is assigned to the server, guaranteeing a fixed port for that client.
 
